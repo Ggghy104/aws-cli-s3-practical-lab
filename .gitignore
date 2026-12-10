@@ -1,0 +1,30 @@
+# AWS credentials and local configuration
+.aws/
+**/.aws/
+credentials
+config
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+secrets/
+*secret*
+*token*
+
+# Local lab outputs
+aws-cli-tutorial/
+sync-download/
+*.log
+*.out
+*.tmp
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
